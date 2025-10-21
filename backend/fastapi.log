@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "c:\Users\Keerthi\Downloads\Intership--main (2)\Intership--main\Lang-Chain\synthetic-data-gen\backend\main.py", line 124, in <module>
+    from graph import build_graph
+  File "c:\Users\Keerthi\Downloads\Intership--main (2)\Intership--main\Lang-Chain\synthetic-data-gen\backend\graph.py", line 451, in <module>
+    from langgraph.graph import StateGraph
+ModuleNotFoundError: No module named 'langgraph'
